@@ -1,0 +1,10 @@
+model,fit_seconds,fit_range,runs,hardware,device,load_avg_start
+seasonal_naive,0.0,2014-01-01..2016-12-31,1,Apple M4 Pro,mps,2.5
+how_mean,0.0,2014-01-01..2016-12-31,1,Apple M4 Pro,mps,2.5
+profile_level,0.0,2014-01-01..2016-12-31,1,Apple M4 Pro,mps,2.5
+offset_glm,0.7,2014-01-01..2016-12-31,1,Apple M4 Pro,mps,2.5
+poisson_glm,2.7,2014-01-01..2016-12-31,1,Apple M4 Pro,mps,2.5
+negbin_glm,3.5,2014-01-01..2016-12-31,1,Apple M4 Pro,mps,2.5
+sarima,46.1,2014-01-01..2016-12-31,1,Apple M4 Pro,mps,2.5
+xgboost,4.2,2014-01-01..2016-12-31,1,Apple M4 Pro,mps,2.5
+lstm,5.7,2014-01-01..2016-12-31,1,Apple M4 Pro,mps,2.5

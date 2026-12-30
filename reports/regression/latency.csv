@@ -1,0 +1,10 @@
+model,latency_median_ms,latency_p95_ms,calls,hardware,load_avg
+seasonal_naive,12.533062494185288,13.55683270667214,200,"Apple M4 Pro, 14 cores, 48 GB, macOS 27.3.1, CPU inference",5.8 (start) / 4.0 (end)
+how_mean,20.030561994644813,20.840847303770715,200,"Apple M4 Pro, 14 cores, 48 GB, macOS 27.3.1, CPU inference",5.8 (start) / 4.0 (end)
+profile_level,7.819165999535471,8.003410103992792,200,"Apple M4 Pro, 14 cores, 48 GB, macOS 27.3.1, CPU inference",5.8 (start) / 4.0 (end)
+offset_glm,32.829708499775734,34.5938270977058,200,"Apple M4 Pro, 14 cores, 48 GB, macOS 27.3.1, CPU inference",5.8 (start) / 4.0 (end)
+poisson_glm,36.071624999749474,43.28562260052422,200,"Apple M4 Pro, 14 cores, 48 GB, macOS 27.3.1, CPU inference",5.8 (start) / 4.0 (end)
+negbin_glm,36.19691650237655,37.7291500029969,200,"Apple M4 Pro, 14 cores, 48 GB, macOS 27.3.1, CPU inference",5.8 (start) / 4.0 (end)
+sarima,675.451854003768,1222.2090649112943,200,"Apple M4 Pro, 14 cores, 48 GB, macOS 27.3.1, CPU inference",5.8 (start) / 4.0 (end)
+xgboost,33.560291994945146,42.40648094273638,200,"Apple M4 Pro, 14 cores, 48 GB, macOS 27.3.1, CPU inference",5.8 (start) / 4.0 (end)
+lstm,59.761938005976845,62.70327644015196,200,"Apple M4 Pro, 14 cores, 48 GB, macOS 27.3.1, CPU inference",5.8 (start) / 4.0 (end)

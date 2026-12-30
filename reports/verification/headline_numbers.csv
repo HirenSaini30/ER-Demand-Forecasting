@@ -1,0 +1,26 @@
+claim,expected,file_value,recomputed_value,match
+val 2016 ProfileLevel W=6 MAE,4.162,4.1617,4.1617,True
+val 2016 ProfileLevel W=6 R2,0.76,0.7568,0.7568,True
+val 2016 ProfileLevel W=24 WAPE,8.9 %,8.8539,8.8539,True
+"val 2016 ProfileLevel latency median ms (re-measured, factor-2 check)",7.8,7.8192,5.8843,True
+val 2016 XGBoost W=6 MAE,4.199,4.1991,4.1991,True
+val 2016 XGBoost W=6 R2,0.75,0.7535,0.7535,True
+val 2016 XGBoost W=24 WAPE,9.1 %,9.0768,9.0768,True
+"val 2016 XGBoost latency median ms (re-measured, factor-2 check)",33.6,33.5603,31.0715,True
+val 2016 OffsetGLM W=6 MAE,4.208,4.2075,4.2075,True
+val 2016 OffsetGLM W=6 R2,0.75,0.7527,0.7527,True
+val 2016 OffsetGLM W=24 WAPE,9.2 %,9.2156,9.2156,True
+"val 2016 OffsetGLM latency median ms (re-measured, factor-2 check)",32.8,32.8297,25.1419,True
+val 2016 LSTM W=6 MAE,4.269,4.2693,4.2693,True
+val 2016 LSTM W=6 R2,0.74,0.7439,0.7439,True
+val 2016 LSTM W=24 WAPE,9.3 %,9.3083,9.3083,True
+"val 2016 LSTM latency median ms (re-measured, factor-2 check)",59.8,59.7619,61.0678,True
+val 2016 hour-of-week mean W=6 MAE,4.539,4.5385,4.5385,True
+val 2016 hour-of-week mean W=6 R2,0.71,0.7107,0.7107,True
+val 2016 hour-of-week mean W=24 WAPE,9.6 %,9.6144,9.6144,True
+"val 2016 hour-of-week mean latency median ms (re-measured, factor-2 check)",20.0,20.0306,15.0442,True
+test 2017 ProfileLevel W=24 WAPE,8.0 %,8.0208,8.0208,True
+test 2017 ProfileLevel W=24 MAE,9.214,9.2142,9.2142,True
+test 2017 ProfileLevel W=24 MAE reduction vs hour-of-week mean,10.3 %,10.2732,10.2732,True
+test 2017 W=6 class accuracy (profile_level:proba),76.9 %,76.8620,76.8618,True
+test 2017 W=6 macro F1 (profile_level:proba),0.76,0.7595,0.7595,True

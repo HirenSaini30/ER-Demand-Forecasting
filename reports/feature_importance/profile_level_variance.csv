@@ -1,0 +1,9 @@
+kind,k,component,variance_share,split,interpretation
+hour,1,calendar profile,0.9824091807513101,val,"model reliance, not causal effect"
+hour,1,trailing level,0.017590819248689868,val,"model reliance, not causal effect"
+hour,24,calendar profile,0.9822411712453633,val,"model reliance, not causal effect"
+hour,24,trailing level,0.017758828754636538,val,"model reliance, not causal effect"
+window,4,calendar profile,0.9794052621953004,val,"model reliance, not causal effect"
+window,4,trailing level,0.02059473780469955,val,"model reliance, not causal effect"
+window,24,calendar profile,0.2918781202875506,val,"model reliance, not causal effect"
+window,24,trailing level,0.7081218797124496,val,"model reliance, not causal effect"
