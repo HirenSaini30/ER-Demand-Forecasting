@@ -1,0 +1,73 @@
+{
+ "config": {
+  "early_stopping_rounds": 50,
+  "feature_set": "history+calendar",
+  "holdout_weeks": 13,
+  "horizons": [
+   1,
+   4,
+   6,
+   12,
+   24
+  ],
+  "level_eps": 0.0,
+  "level_floor": 0.0,
+  "n_jobs": 2,
+  "normalize_level": true,
+  "objective": "count:poisson",
+  "params": {
+   "colsample_bytree": 0.8,
+   "learning_rate": 0.1,
+   "max_depth": 3,
+   "min_child_weight": 20,
+   "n_estimators": 1000,
+   "subsample": 0.8
+  },
+  "refit_full": true,
+  "seed": 0,
+  "window_dispersion": "train",
+  "window_params": {
+   "colsample_bytree": 0.8,
+   "learning_rate": 0.05,
+   "max_depth": 4,
+   "min_child_weight": 20,
+   "n_estimators": 1000,
+   "subsample": 0.8
+  },
+  "windows": [
+   4,
+   6,
+   12,
+   24
+  ]
+ },
+ "device": "mps",
+ "fit_range": [
+  "2014-01-01 00:00:00",
+  "2016-12-31 23:00:00"
+ ],
+ "horizons": [
+  1,
+  4,
+  6,
+  12,
+  24
+ ],
+ "model": "xgboost",
+ "n_observed_hours": 25413,
+ "python": "3.13.9",
+ "versions": {
+  "numpy": "2.6.0",
+  "pandas": "3.1.2",
+  "scikit-learn": "1.10.0",
+  "statsmodels": "0.15.0",
+  "torch": "2.16.0",
+  "xgboost": "3.5.0"
+ },
+ "windows": [
+  4,
+  6,
+  12,
+  24
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "config": {
+  "alpha": 1e-05,
+  "horizons": [
+   1,
+   4,
+   6,
+   12,
+   24
+  ],
+  "max_iter": 200,
+  "window_dispersion": "train",
+  "windows": [
+   4,
+   6,
+   12,
+   24
+  ]
+ },
+ "device": "mps",
+ "fit_range": [
+  "2014-01-01 00:00:00",
+  "2016-12-31 23:00:00"
+ ],
+ "horizons": [
+  1,
+  4,
+  6,
+  12,
+  24
+ ],
+ "model": "offset_glm",
+ "n_observed_hours": 25413,
+ "python": "3.13.9",
+ "versions": {
+  "numpy": "2.6.0",
+  "pandas": "3.1.2",
+  "scikit-learn": "1.10.0",
+  "statsmodels": "0.15.0",
+  "torch": "2.16.0",
+  "xgboost": "3.5.0"
+ },
+ "windows": [
+  4,
+  6,
+  12,
+  24
+ ]
+}
