@@ -1,6 +1,5 @@
 # ED demand forecasting
 
-[![CI](https://github.com/HirenSaini30/ER-Demand-Forecasting/actions/workflows/ci.yml/badge.svg)](https://github.com/HirenSaini30/ER-Demand-Forecasting/actions/workflows/ci.yml)
 
 Forecasts emergency department patient arrivals from historical demand patterns and compares nine statistical and
 machine learning models across hourly and cumulative prediction windows.
