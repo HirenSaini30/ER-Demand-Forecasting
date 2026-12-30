@@ -1,0 +1,64 @@
+# environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+htmlcov/
+*.log
+
+# data (CC0, but ignored by default; scripts/download_data.py regenerates it)
+data/
+*.parquet
+*.pkl
+*.pickle
+*.joblib
+
+# secrets and credentials
+.env*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa*
+id_ed25519*
+.netrc
+.pypirc
+.npmrc
+credentials.json
+credentials*.json
+*.credentials
+secrets.json
+secrets.y*ml
+.secrets*
+*.token
+token.json
+*apikey*.txt
+*api_key*.txt
+service-account*.json
+
+# assistant work files
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+.playwright-mcp/
+
+# node / build output
+node_modules/
+.next/
+out/
+build/
+dist/
+*.egg-info/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

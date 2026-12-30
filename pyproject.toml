@@ -1,0 +1,40 @@
+[project]
+name = "erdf"
+version = "0.1.0"
+description = "Hourly emergency department arrival forecasting (research-informed prototype, not clinically validated)"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "holidays>=0.111",
+    "matplotlib>=3.11",
+    "numpy>=2.5",
+    "openpyxl>=3.1",
+    "pandas>=3.1",
+    "pyarrow>=27",
+    "scikit-learn>=1.10",
+    "scipy>=1.18",
+    "statsmodels>=0.15",
+    "torch>=2.16",
+    "xgboost>=3.5",
+]
+
+[dependency-groups]
+dev = ["pytest>=9.2"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/erdf"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["data: needs the downloaded dataset (scripts/download_data.py); deselect with -m 'not data'"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "E501", "F", "B", "UP"]
+ignore = ["B905"]  # zip() without strict=: lengths are equal by construction throughout
