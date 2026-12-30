@@ -4,9 +4,6 @@
 Forecasts emergency department patient arrivals from historical demand patterns and compares nine statistical and
 machine learning models across hourly and cumulative prediction windows.
 
-This is a research prototype built on one public series from 2014 to 2017. It is not clinically validated and is
-not for operational or clinical decisions. It was developed with AI coding assistance (Claude Code).
-
 ## Results
 
 2016 is the validation year, the only year used to make choices. Models were fitted on 2014–2015.
