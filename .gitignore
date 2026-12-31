@@ -11,14 +11,12 @@ __pycache__/
 htmlcov/
 *.log
 
-# data (CC0, but ignored by default; scripts/download_data.py regenerates it)
 data/
 *.parquet
 *.pkl
 *.pickle
 *.joblib
 
-# secrets and credentials
 .env*
 *.env
 *.pem
